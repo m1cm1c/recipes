@@ -658,24 +658,24 @@ GitHub: https://github.com/m1cm1c/recipes
 ** Pilzpfanne mit Rahmspinat und Basmatireis
 Für 4 Portionen.
 *** Zutaten
-| *Menge*      | *Zutat*                      |
-|--------------+------------------------------|
-| 300 g        | Basmatireis (ungekocht)      |
-| 300 g        | frische Champignons          |
-| 1 Esslöffel  | Olivenöl                     |
-| 300 g        | gewürzte TK-Waldpilzmischung |
-| 2            | Zwiebeln                     |
-| 1 Esslöffel  | Butter                       |
-| 4 Zehen      | Knoblauch                    |
-| 1 Teelöffel  | Thymian                      |
-| 450 g        | TK-Rahmspinat                |
-| 250 ml       | Sahne                        |
-| 2 Teelöffel  | mittelscharfer Senf          |
-| 1 Prise      | Muskat                       |
-|              | schwarzer Pfeffer            |
-| 100–150 ml   | Gemüsebrühe                  |
-| 2 Teelöffel  | Zitronensaft                 |
-|              | Salz nach Bedarf             |
+| *Menge*     | *Zutat*                              |
+|-------------+--------------------------------------|
+| 2 Tassen    | Basmatireis (ungekocht)              |
+| 300 g       | frische Champignons                  |
+| 1 Esslöffel | Olivenöl                             |
+| 300 g       | gewürzte TK-Waldpilzmischung (Penny) |
+| 2           | Zwiebeln                             |
+| 1 Esslöffel | Butter                               |
+| 4 Zehen     | Knoblauch                            |
+| 1 Teelöffel | Thymian                              |
+| 450 g       | TK-Rahmspinat (Penny)                |
+| 200 ml      | Sahne                                |
+| 2 Teelöffel | mittelscharfer Senf                  |
+| 1 Prise     | Muskat                               |
+|             | schwarzer Pfeffer                    |
+| 100–150 ml  | Gemüsebrühe                          |
+| 2 Teelöffel | Zitronensaft                         |
+|             | Salz nach Bedarf                     |
 *** Zubereitung
 1. Den Basmatireis waschen und nach Packungsanleitung kochen.
 2. Die Champignons putzen, in dicke Scheiben schneiden und im Olivenöl in einer großen Pfanne bei hoher Hitze 5 bis 7 Minuten goldbraun braten. Herausnehmen und beiseitestellen.
