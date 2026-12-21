@@ -656,36 +656,38 @@ GitHub: https://github.com/m1cm1c/recipes
 *** Alternativen
 - Statt "Bresso Frischkäse Kirschtomaten und Chilli" kann auch 1 Becker Crème Fraîche verwendet werden.
 ** Pilzpfanne mit Rahmspinat und Basmatireis
-Für 4 Portionen.
 *** Zutaten
-| *Menge*     | *Zutat*                              |
-|-------------+--------------------------------------|
-| 2 Tassen    | Basmatireis (ungekocht)              |
-| 300 g       | frische Champignons                  |
-| 1 Esslöffel | Olivenöl                             |
-| 300 g       | gewürzte TK-Waldpilzmischung (Penny) |
-| 2           | Zwiebeln                             |
-| 1 Esslöffel | Butter                               |
-| 4 Zehen     | Knoblauch                            |
-| 1 Teelöffel | Thymian                              |
-| 450 g       | TK-Rahmspinat (Penny)                |
-| 200 ml      | Sahne                                |
-| 2 Teelöffel | mittelscharfer Senf                  |
-| 1 Prise     | Muskat                               |
-|             | schwarzer Pfeffer                    |
-| 100–150 ml  | Gemüsebrühe                          |
-| 2 Teelöffel | Zitronensaft                         |
-|             | Salz nach Bedarf                     |
+| *Menge*       | *Zutat*                              |
+|---------------+--------------------------------------|
+| 2 Tassen      | Basmatireis                          |
+| 300 g         | frische Champignons                  |
+| 1 Esslöffel   | Olivenöl                             |
+| 300 g         | gewürzte TK-Waldpilzmischung (Penny) |
+| 2             | Zwiebeln                             |
+| 1 Esslöffel   | Butter                               |
+| 4 Zehen       | Knoblauch                            |
+| 1 Teelöffel   | Thymian                              |
+| 450 g         | TK-Rahmspinat (Penny)                |
+| 200 ml        | Sahne                                |
+| 2 Teelöffel   | mittelscharfer Senf                  |
+|               | Muskatnuss                           |
+|               | Pfeffer                              |
+| 100 bis 150 g | Wasser                               |
+| 2 g           | Gemüsebrühenpulver                   |
+| 2 Teelöffel   | Zitronensaft                         |
+|               | Salz                                 |
 *** Zubereitung
-1. Den Basmatireis waschen und nach Packungsanleitung kochen.
-2. Die Champignons putzen, in dicke Scheiben schneiden und im Olivenöl in einer großen Pfanne bei hoher Hitze 5 bis 7 Minuten goldbraun braten. Herausnehmen und beiseitestellen.
+1. Den Basmatireis waschen und kochen.
+2. Die Champignons putzen, in dicke Scheiben schneiden, und im Olivenöl in einer großen Pfanne bei hoher Hitze 5 bis 7 Minuten lang goldbraun braten. Herausnehmen und beiseitestellen.
 3. Die tiefgefrorene Waldpilzmischung in derselben Pfanne nach Packungsanleitung garen. Die Flüssigkeit weitgehend verdampfen lassen.
-4. Die Zwiebeln würfeln und mit der Butter zu den Waldpilzen geben. Etwa 3 Minuten glasig dünsten.
-5. Den Knoblauch fein hacken und mit dem Thymian 30 Sekunden mitbraten.
+4. Die Zwiebeln würfeln und mit der Butter zu den Waldpilzen geben. Ca. 3 Minuten lang glasig dünsten.
+5. Den Knoblauch zerkleinern und mit dem Thymian 30 Sekunden lang mitbraten.
 6. Den Rahmspinat in einem separaten Topf nach Packungsanleitung zubereiten und zu den Waldpilzen geben.
-7. Sahne, Senf, Muskat und Pfeffer unterrühren. Zunächst 100 ml Gemüsebrühe angießen.
-8. Die Champignons wieder hinzugeben und alles 3 bis 5 Minuten köcheln lassen. Falls die Soße zu dick ist, bis zu 50 ml weitere Gemüsebrühe unterrühren.
-9. Mit Zitronensaft und bei Bedarf mit Salz abschmecken. Mit dem Basmatireis servieren.
+7. Die Sahne, den Senf, die Muskatnuss, und den Pfeffer unterrühren.
+8. 100 g Wasser und das Gemüsebrühenpulver hinzugeben.
+9. Die Champignons hinzugeben und 3 bis 5 Minuten lang köcheln lassen. Bei Bedarf bis zu 50 g Wasser hinzugeben.
+10. Mit Zitronensaft und Salz abschmecken.
+11. Den Basmatireis auf 4 Teller verteilen und die Pilz-Spinat-Soße darübergeben.
 ** Pilzsoße (für Spaghetti)
 *** Zutaten
 | *Menge*          | *Zutat*            |
